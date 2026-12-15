@@ -109,7 +109,28 @@ export default function CreateWorkoutPage() {
     }
   }
 
-  function handleCancel() {}
+  function handleCancel() {
+    // Reset all fields to their initial state
+    setName("");
+    setDescription("");
+    setDays([
+      { dayNumber: 1, name: "", exercises: [] },
+      { dayNumber: 2, name: "", exercises: [] },
+      { dayNumber: 3, name: "", exercises: [] },
+      { dayNumber: 4, name: "", exercises: [] },
+      { dayNumber: 5, name: "", exercises: [] },
+      { dayNumber: 6, name: "", exercises: [] },
+      { dayNumber: 7, name: "", exercises: [] },
+    ]);
+    setSelectedDay(1);
+    setExpandedDay(null);
+    setExercisePage(0);
+    setExerciseName("");
+    setCategoryId("");
+    setMuscleId("");
+    setEquipmentId("");
+    setSaving(false);
+  }
 
   function handleNameChange(event) {
     setName(event.target.value);
