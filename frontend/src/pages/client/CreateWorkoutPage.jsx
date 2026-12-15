@@ -166,6 +166,21 @@ export default function CreateWorkoutPage() {
     );
   }
 
+  function handleRemoveExercise(dayNumber, exerciseId) {
+    setDays(
+      days.map((day) =>
+        day.dayNumber === dayNumber
+          ? {
+              ...day,
+              exercises: day.exercises.filter(
+                (exercise) => exercise.id !== exerciseId,
+              ),
+            }
+          : day,
+      ),
+    );
+  }
+
   return (
     <div className="client-layout">
       <SideBar />
@@ -189,6 +204,7 @@ export default function CreateWorkoutPage() {
             onDaySelect={setSelectedDay}
             onDayExpand={handleExpandDay}
             expandedDay={expandedDay}
+            onRemoveExercise={handleRemoveExercise}
           />
           <ExercisePicker
             exercises={exercises}

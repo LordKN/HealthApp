@@ -5,6 +5,7 @@ export default function WorkoutDays({
   onDaySelect,
   onDayExpand,
   expandedDay,
+  onRemoveExercise,
 }) {
   return (
     <section className="workout-days">
@@ -70,6 +71,14 @@ export default function WorkoutDays({
                         ))}
                       </div>
                     </div>
+
+                    <button
+                      onClick={() =>
+                        onRemoveExercise(day.dayNumber, exercise.id)
+                      }
+                    >
+                      <span className="remove-exercise-icon">🗑️</span>
+                    </button>
                   </div>
                 ))}
               </div>
