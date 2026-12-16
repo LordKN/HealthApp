@@ -7,6 +7,7 @@ import CoachDashboard from "./pages/coach/CoachDashboard";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import ExerciseCatalog from "./pages/client/ExerciseCatalog";
 import CreateWorkoutPage from "./pages/client/CreateWorkoutPage";
+import ViewWorkoutPage from "./pages/client/ViewWorkoutPage";
 
 import Signup from "./pages/Signup";
 export default function App() {
@@ -22,6 +23,7 @@ export default function App() {
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
         <Route path="/client/exercises" element={<ExerciseCatalog />} />
         <Route path="/client/workouts" element={<CreateWorkoutPage />} />
+        <Route path="/client/view-workout" element={<ViewWorkoutPage />} />
       </Routes>
     </Router>
   );

@@ -92,7 +92,7 @@ export default function ClientDashboard() {
               icon="📋"
               title="View Workout"
               description="Check your current workout plan"
-              to="/client/workouts"
+              to="/client/view-workout"
             />
 
             <QuickActions

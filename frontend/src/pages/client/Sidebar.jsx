@@ -8,6 +8,7 @@ import {
   ClipboardList,
   UserRound,
   LogOut,
+  Heart,
 } from "lucide-react";
 
 export default function Sidebar() {
@@ -49,6 +50,11 @@ export default function Sidebar() {
           <NavLink to="/client/workouts">
             <ClipboardList size={15} />
             Workouts
+          </NavLink>
+
+          <NavLink to="/client/view-workout">
+            <Heart size={15} />
+            View Workout
           </NavLink>
 
           <NavLink to="/client/profile">
