@@ -1,0 +1,21 @@
+.create-workout-button {
+  padding: 12px 22px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.create-workout-button {
+  background-color: #1677ff;
+  color: white;
+
+  border: none;
+}
+
+.create-workout-button:hover {
+  background-color: #0f67df;
+}
