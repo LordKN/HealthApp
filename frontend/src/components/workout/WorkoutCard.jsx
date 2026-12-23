@@ -1,7 +1,10 @@
 import strengthImg from "../../assets/images/strength.jpg";
 import { CalendarDays, Dumbbell } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 export default function WorkoutCard({ workout }) {
+  const navigate = useNavigate();
+
   const trainingDays = workout.days.filter(
     (day) => day.exercises.length > 0,
   ).length;
@@ -11,7 +14,10 @@ export default function WorkoutCard({ workout }) {
     0,
   );
   return (
-    <div className="workout-card">
+    <div
+      className="workout-card"
+      onClick={() => navigate(`/client/current-workout/${workout.id}`)}
+    >
       <div className="workout-card-image">
         <img src={strengthImg} alt="Strength Cover" />
       </div>

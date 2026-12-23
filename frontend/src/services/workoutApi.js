@@ -14,3 +14,18 @@ export async function getAllWorkouts(accessToken) {
 
   return response.json();
 }
+
+export async function getWorkoutById(accessToken, id) {
+  const response = await fetch(`${API_BASE_URL}/workouts/${id}`, {
+    method: "GET",
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+    },
+  });
+
+  if (!response.ok) {
+    throw new Error("Failed to fetch workout");
+  }
+
+  return response.json();
+}
