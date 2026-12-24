@@ -6,6 +6,7 @@ import CurrentWorkoutHeader from "../../components/workout/CurrentWorkoutHeader"
 import WorkoutSummary from "../../components/workout/WorkoutSummary";
 import "../../assets/css/CurrentWorkout.css";
 import Sidebar from "./Sidebar";
+import CurrentWorkoutDays from "../../components/workout/CurrentWorkoutDays";
 
 export default function CurrentWorkoutPage() {
   const { id } = useParams();
@@ -34,6 +35,7 @@ export default function CurrentWorkoutPage() {
       <main className="current-workout-page">
         <CurrentWorkoutHeader workout={workout} />
         <WorkoutSummary workout={workout} />
+        <CurrentWorkoutDays days={workout.days} />
       </main>
     </div>
   );
